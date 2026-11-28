@@ -1,0 +1,37 @@
+db.irshaad.insertMany([
+  {
+    name: "Ayaan",
+    email: "ayaan@gmail.com",
+    age: 22,
+    district: "Hodan",
+    courses: ["React", "Node.js"]
+  },
+  {
+    name: "Mohamed",
+    email: "mohamed@gmail.com",
+    age: 24,
+    district: "Wadajir",
+    courses: ["JavaScript", "MongoDB"]
+  },
+  {
+    name: "Hodan",
+    email: "hodan@gmail.com",
+    age: 21,
+    district: "Yaqshiid",
+    courses: ["HTML", "CSS"]
+  },
+  {
+    name: "Ahmed",
+    email: "ahmed@gmail.com",
+    age: 23,
+    district: "Karaan",
+    courses: ["React", "Express.js"]
+  },
+  {
+    name: "Fatima",
+    email: "fatima@gmail.com",
+    age: 20,
+    district: "Deynile",
+    courses: ["Python", "MongoDB"]
+  }
+]);
