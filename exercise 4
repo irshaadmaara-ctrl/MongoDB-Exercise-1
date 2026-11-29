@@ -1,0 +1,32 @@
+db.irshaad.insertMany([
+  {
+    name: "Ayaan",
+    course: "React",
+    score: 90
+  },
+  {
+    name: "Mohamed",
+    course: "React",
+    score: 88
+  },
+  {
+    name: "Hodan",
+    course: "JavaScript",
+    score: 92
+  },
+  {
+    name: "Ahmed",
+    course: "React",
+    score: 75
+  },
+  {
+    name: "Fatima",
+    course: "JavaScript",
+    score: 87
+  },
+  {
+    name: "Ayaan",
+    course: "MongoDB",
+    score: 95
+  }
+]);
